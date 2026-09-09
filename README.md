@@ -94,14 +94,11 @@ Desarrollador Full Stack Junior en formación, enfocado en construir aplicacione
 ---
 
 ## 📊 GitHub Stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CastoGil&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=CastoGil&theme=tokyonight" alt="GitHub streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=CastoGil&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CastoGil&layout=compact&langs_count=8&theme=tokyonight" alt="Top languages" />
-</p>
-<p align="left">
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=CastoGil&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
