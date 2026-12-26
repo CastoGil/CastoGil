@@ -4,9 +4,19 @@
 
 [Portfolio en español](https://casto-gil-portfolio.vercel.app/es) · [Portfolio in English](https://casto-gil-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/castogil) · [Correo](mailto:casto782@gmail.com)
 
-Desarrollo **APIs REST e integraciones** con Java, Spring Boot, Node.js y TypeScript. Trabajo en proyectos freelance para clientes de ingeniería y consultoría mientras curso la Tecnicatura Universitaria en Programación en la UTN.
+Desarrollo **APIs REST e integraciones** con Java, Spring Boot, Node.js y TypeScript. Automatizo flujos con n8n e integro IA local con Ollama. Trabajo en proyectos freelance para clientes de ingeniería y consultoría mientras curso la Tecnicatura Universitaria en Programación en la UTN.
 
 ## Proyectos destacados
+
+### [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) · IA local y automatización
+
+¿Cómo resumir una consulta sin compartir toda la conversación con un modelo? El bot registra el avance en **nueve estados**. Un proceso en segundo plano envía a **n8n** solo dos opciones del menú. **Ollama** ejecuta Qwen 2.5 en CPU y devuelve un resumen y una pregunta que el asesor revisa en React. Si la respuesta no pasa la validación, el panel muestra una plantilla identificada.
+
+**Node.js · TypeScript · MongoDB · React · Ollama · n8n · Docker Compose · GitHub Actions**
+
+Verifiqué **19 pruebas automatizadas** y una prueba adicional con Docker Compose que confirmó la persistencia de una respuesta real de Ollama en MongoDB. La demo usa datos ficticios y funciona sin claves de APIs pagas. Pendiente de producción.
+
+[Ver caso técnico](https://casto-gil-portfolio.vercel.app/es/proyectos/whatsapp-lead-qualification-bot) · [Ejecutar la demo local](https://github.com/CastoGil/whatsapp-lead-qualification-bot#readme) · [Ver pruebas e integración](https://github.com/CastoGil/whatsapp-lead-qualification-bot/actions/runs/51985924171)
 
 ### [Contraplano](https://github.com/CastoGil/contraplano) · Control de cambios en obra
 
@@ -14,13 +24,6 @@ Cuando dos personas editan una observación sobre un plano, ¿cómo se evita que
 
 **Java 25 · Spring Boot · JPA · MySQL · React · JUnit**  
 Proyecto freelance en desarrollo. Se ejecuta localmente. [Ver caso técnico](https://casto-gil-portfolio.vercel.app/es/proyectos/contraplano)
-
-### [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) · Integración de mensajería
-
-Implementé un flujo de **9 estados** que recibe consultas por webhooks de WhatsApp Business, conserva la conversación en MongoDB y entrega al asesor el contexto de cada contacto en un panel React.
-
-**TypeScript · Node.js · Express · WhatsApp Cloud API · MongoDB**  
-Proyecto freelance pendiente de puesta en producción. [Ver flujo y arquitectura](https://github.com/CastoGil/whatsapp-lead-qualification-bot#readme)
 
 ### [E-commerce End-to-End](https://github.com/CastoGil/ecommerce-end-to-end) · Pagos y calidad de API
 
@@ -33,18 +36,18 @@ Proyecto formativo. [Ver pruebas](https://github.com/CastoGil/ecommerce-end-to-e
 
 - **Calidad.** Pruebo APIs con Postman, JUnit y MockMvc en Java, y con Mocha, Chai y Supertest en Node.js.
 - **IA en el desarrollo.** Uso ChatGPT para analizar requisitos y depurar código. Exploro Claude para revisar alternativas de diseño. Verifico los cambios con pruebas y revisión propia.
-- **En formación.** Estoy aprendiendo a integrar modelos de lenguaje y agentes en aplicaciones backend.
+- **En formación.** Estudio cómo evaluar respuestas de modelos de lenguaje y diseñar agentes.
 
 <details>
 <summary><strong>English profile</strong></summary>
 
 I'm a junior backend and full-stack developer based in Buenos Aires, open to remote work. I build REST APIs and integrations with Java, Spring Boot, Node.js and TypeScript while studying programming at UTN.
 
+- [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) uses n8n and Ollama to generate advisor briefs from two menu selections. GitHub Actions verified 19 automated tests and a Docker Compose integration check with MongoDB. Local demo, pending production launch. [Test run](https://github.com/CastoGil/whatsapp-lead-qualification-bot/actions/runs/51985924171)
 - [Contraplano](https://casto-gil-portfolio.vercel.app/en/proyectos/contraplano) protects construction drawing annotations from stale edits. In development, running locally.
-- [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) connects incoming messages to a nine-state workflow and a dashboard for sales teams. Pending production launch.
 - [E-commerce End-to-End](https://casto-gil-portfolio.vercel.app/en/proyectos/ecommerce-end-to-end) combines role-based access, Stripe Checkout, OpenAPI documentation and API tests.
 
-I use AI tools to support debugging and code review, then verify changes with tests. I'm also learning how to integrate language models into backend services.
+I use AI tools to support debugging and code review, then verify changes with tests. I’m studying model evaluation and agent design.
 
 </details>
 
