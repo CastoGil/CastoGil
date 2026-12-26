@@ -1,114 +1,56 @@
-<h1 align="center">👋 Hola, soy Casto Gil</h1>
+# Casto Gil
 
-<p align="center">
-  <b>Full Stack Developer Junior</b> · JavaScript · TypeScript · React · Node.js · Java · MySQL · MongoDB
-</p>
+**Backend & Full Stack Developer Jr.** · Buenos Aires, Argentina (UTC−3) · Disponible para trabajo remoto
 
-<p align="center">
-  <a href="mailto:casto782@gmail.com"><img src="https://img.shields.io/badge/Email-casto782%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-  <a href="https://github.com/CastoGil"><img src="https://img.shields.io/badge/GitHub-CastoGil-24292E?style=for-the-badge&logo=github" alt="github" /></a>
-  <a href="https://www.linkedin.com/in/castogil"><img src="https://img.shields.io/badge/LinkedIn-Casto%20Gil-0A66C2?style=for-the-badge&logo=linkedin" alt="linkedin" /></a>
-</p>
+[Portfolio en español](https://casto-gil-portfolio.vercel.app/es) · [Portfolio in English](https://casto-gil-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/castogil) · [Correo](mailto:casto782@gmail.com)
 
-<p align="center"><i>
-Desarrollador Full Stack Junior en formación, enfocado en construir aplicaciones web con JavaScript, TypeScript, React y Node.js, complementando el backend con Java y bases de datos MySQL/MongoDB. También cuento con experiencia práctica en APIs, autenticación, Git/GitHub y fundamentos de testing.
-</i></p>
+Desarrollo **APIs REST e integraciones** con Java, Spring Boot, Node.js y TypeScript. Trabajo en proyectos freelance para clientes de ingeniería y consultoría mientras curso la Tecnicatura Universitaria en Programación en la UTN.
 
-<p align="center">
-  <b>Disponible remoto · UTC-3 (Buenos Aires) · ES/EN</b> · ¿Colaboramos?
-  → <a href="mailto:casto782@gmail.com">casto782@gmail.com</a> · <a href="https://www.linkedin.com/in/castogil">LinkedIn</a>
-</p>
+## Proyectos destacados
 
----
+### [Contraplano](https://github.com/CastoGil/contraplano) · Control de cambios en obra
 
-## 👋 Bienvenid@ / Welcome
+Cuando dos personas editan una observación sobre un plano, ¿cómo se evita que una sobrescriba el trabajo de la otra? La API compara la versión recibida con la guardada. Si la edición quedó desactualizada, responde con `HTTP 409` para que el usuario recargue los cambios.
 
-**ES.** Actualmente desarrollo y practico soluciones web con **JavaScript, TypeScript, HTML, CSS, React y Node.js/Express**, junto con **Java**, **MySQL** y **MongoDB**. Mi formación incluye consumo de APIs, autenticación, manejo del DOM, LocalStorage, Git/GitHub y prácticas de testing. Busco oportunidades **Junior / Trainee** donde pueda seguir creciendo en desarrollo Full Stack.
+**Java 25 · Spring Boot · JPA · MySQL · React · JUnit**  
+Proyecto freelance en desarrollo. Se ejecuta localmente. [Ver caso técnico](https://casto-gil-portfolio.vercel.app/es/proyectos/contraplano)
 
-**EN.** I am currently building and practicing web solutions with **JavaScript, TypeScript, HTML, CSS, React and Node.js/Express**, together with **Java**, **MySQL** and **MongoDB**. My training includes API consumption, authentication, DOM manipulation, LocalStorage, Git/GitHub and testing fundamentals. I am looking for **Junior / Trainee** opportunities where I can continue growing as a Full Stack Developer.
+### [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) · Integración de mensajería
 
-## 💻 Tech Stack
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=000" alt="javascript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="typescript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000" alt="react" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="express" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white" alt="java" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="mysql" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="mongodb" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="git" />
-</p>
+Implementé un flujo de **9 estados** que recibe consultas por webhooks de WhatsApp Business, conserva la conversación en MongoDB y entrega al asesor el contexto de cada contacto en un panel React.
 
-### Conocimientos adicionales
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="python" />
-  <img src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white" alt="django" />
-  <img src="https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white" alt="solidity" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=000" alt="swagger" />
-  <img src="https://img.shields.io/badge/Testing-Mocha%20%7C%20Chai%20%7C%20Supertest-25A162" alt="testing" />
-</p>
+**TypeScript · Node.js · Express · WhatsApp Cloud API · MongoDB**  
+Proyecto freelance pendiente de puesta en producción. [Ver flujo y arquitectura](https://github.com/CastoGil/whatsapp-lead-qualification-bot#readme)
 
----
+### [E-commerce End-to-End](https://github.com/CastoGil/ecommerce-end-to-end) · Pagos y calidad de API
 
-## 🚀 Proyectos destacados
+Conecté autenticación por roles, carrito persistente y Stripe Checkout. Documenté la API con OpenAPI y escribí pruebas para usuarios, productos y carrito.
 
-- 💻 **Prácticas de Desarrollo Web UTN** — Recorrido progresivo desde HTML y CSS hasta JavaScript, DOM, LocalStorage, Fetch API, TypeScript, Vite y autenticación.
-  _Stack:_ **HTML, CSS, JavaScript, TypeScript, Vite**.
-  _Objetivo:_ documentar mi evolución práctica y consolidar fundamentos de desarrollo web.
-  🔗 Repo: https://github.com/CastoGil/programacion-web-practicas-utn
+**Node.js · Express · MongoDB · Passport · JWT · Stripe**  
+Proyecto formativo. [Ver pruebas](https://github.com/CastoGil/ecommerce-end-to-end/tree/main/test) · [Ver caso técnico](https://casto-gil-portfolio.vercel.app/es/proyectos/ecommerce-end-to-end)
 
-- 🛒 **E-commerce End-to-End** — Carrito, pagos **Stripe**, auth con **Passport**, roles, reset de password, **tests** (Mocha/Chai/Supertest), documentación.
-  _Stack:_ **Node.js, Express, MongoDB, Handlebars, JWT, Nodemailer**.
-  🔗 Repo: https://github.com/CastoGil/ecommerce-end-to-end
+## Cómo trabajo
 
-- 🔐 **Auth: GitHub OAuth + JWT Cookie** — Login con GitHub, emisión de **JWT**, `auth/current` y rutas protegidas.
-  _Stack:_ **Node.js, Express, Passport.js, Handlebars**.
-  🔗 Repo: https://github.com/CastoGil/auth-github-jwt-cookie
+- **Calidad.** Pruebo APIs con Postman, JUnit y MockMvc en Java, y con Mocha, Chai y Supertest en Node.js.
+- **IA en el desarrollo.** Uso ChatGPT para analizar requisitos y depurar código. Exploro Claude para revisar alternativas de diseño. Verifico los cambios con pruebas y revisión propia.
+- **En formación.** Estoy aprendiendo a integrar modelos de lenguaje y agentes en aplicaciones backend.
 
-- ☕ **REST API en Java (Maven)** — Estructura de backend con `pom.xml` y `src/main`.
-  _Stack:_ **Java**.
-  🔗 Repo: https://github.com/CastoGil/rest-api-java
+<details>
+<summary><strong>English profile</strong></summary>
 
-- 🦄 **Simple DEX (Scroll Sepolia)** — Interfaz y servidor para DEX simple con **Ethers.js**, conexión a **Scroll Sepolia**, agregar/retirar liquidez e intercambio de tokens.
-  _Stack:_ **Node.js/Express, HTML/CSS/JS, Ethers.js, MetaMask**.
-  🔗 Repo: https://github.com/CastoGil/simple-dex-scroll-sepolia
+I'm a junior backend and full-stack developer based in Buenos Aires, open to remote work. I build REST APIs and integrations with Java, Spring Boot, Node.js and TypeScript while studying programming at UTN.
 
-- 🧾 **Subasta en Solidity** — Contrato inteligente con pujas, extensión de tiempo, eventos y manejo de depósitos.
-  _Stack:_ **Solidity**.
-  🔗 Repo: https://github.com/CastoGil/auction-solidity-contract
+- [Contraplano](https://casto-gil-portfolio.vercel.app/en/proyectos/contraplano) protects construction drawing annotations from stale edits. In development, running locally.
+- [WhatsApp Lead Qualification Bot](https://github.com/CastoGil/whatsapp-lead-qualification-bot) connects incoming messages to a nine-state workflow and a dashboard for sales teams. Pending production launch.
+- [E-commerce End-to-End](https://casto-gil-portfolio.vercel.app/en/proyectos/ecommerce-end-to-end) combines role-based access, Stripe Checkout, OpenAPI documentation and API tests.
 
----
+I use AI tools to support debugging and code review, then verify changes with tests. I'm also learning how to integrate language models into backend services.
 
-## 📚 Actualmente aprendiendo y fortaleciendo
+</details>
 
-- JavaScript y TypeScript
-- React
-- Node.js / Express
-- Java
-- APIs REST
-- MySQL y MongoDB
-- Git / GitHub
-- Testing y buenas prácticas
+<details>
+<summary>Otros repositorios · More work</summary>
 
----
+[Autenticación con GitHub OAuth](https://github.com/CastoGil/auth-github-jwt-cookie) · [API REST en Java](https://github.com/CastoGil/rest-api-java) · [Prácticas web de la UTN](https://github.com/CastoGil/programacion-web-practicas-utn) · [Food Store](https://github.com/CastoGil/food-store-programacionIII)
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=CastoGil&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CastoGil&style=flat-square&label=Profile+views" alt="Profile views" />
-</p>
-
----
-
-## 📫 Contacto
-- 📧 **casto782@gmail.com**
-- 💼 **LinkedIn:** https://www.linkedin.com/in/castogil
-
----
-
-## ⚡ Sobre mí
-Me gusta aprender construyendo proyectos, mejorar cada iteración y aplicar buenas prácticas que hagan el código más claro, mantenible y confiable.
+</details>
